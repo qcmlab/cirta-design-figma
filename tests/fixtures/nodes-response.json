@@ -1,0 +1,163 @@
+{
+  "name": "Sample Design",
+  "lastModified": "2026-01-15T10:00:00Z",
+  "version": "123456789",
+  "nodes": {
+    "0:1": {
+      "document": {
+        "id": "0:1",
+        "name": "Sample Screen",
+        "type": "FRAME",
+        "absoluteBoundingBox": { "x": 0, "y": 0, "width": 390, "height": 844 },
+        "clipsContent": true,
+        "layoutMode": "VERTICAL",
+        "paddingLeft": 16,
+        "paddingRight": 16,
+        "paddingTop": 16,
+        "paddingBottom": 24,
+        "itemSpacing": 12,
+        "fills": [
+          { "type": "SOLID", "color": { "r": 0.9607843137254902, "g": 0.9686274509803922, "b": 0.9803921568627451, "a": 1 } }
+        ],
+        "children": [
+          {
+            "id": "0:2",
+            "name": "Header",
+            "type": "FRAME",
+            "absoluteBoundingBox": { "x": 16, "y": 16, "width": 358, "height": 56 },
+            "fills": [],
+            "children": [
+              {
+                "id": "0:3",
+                "name": "Back Button",
+                "type": "FRAME",
+                "absoluteBoundingBox": { "x": 16, "y": 24, "width": 40, "height": 40 },
+                "cornerRadius": 9999,
+                "fills": [
+                  { "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1, "a": 1 } }
+                ],
+                "strokes": [
+                  { "type": "SOLID", "color": { "r": 0.8862745098039215, "g": 0.9098039215686274, "b": 0.9411764705882353, "a": 1 } }
+                ],
+                "strokeWeight": 1,
+                "strokeAlign": "INSIDE"
+              },
+              {
+                "id": "0:4",
+                "name": "Title",
+                "type": "TEXT",
+                "absoluteBoundingBox": { "x": 64, "y": 32, "width": 180, "height": 24 },
+                "characters": "Welcome to Sample",
+                "characterStyleOverrides": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1],
+                "styleOverrideTable": {
+                  "1": {
+                    "fontFamily": "Mulish",
+                    "fontWeight": 700,
+                    "fills": [
+                      { "type": "SOLID", "color": { "r": 0, "g": 0.3607843137254902, "b": 0.6823529411764706, "a": 1 } }
+                    ]
+                  }
+                },
+                "fills": [
+                  { "type": "SOLID", "color": { "r": 0.094, "g": 0.11, "b": 0.145, "a": 1 } }
+                ],
+                "style": {
+                  "fontFamily": "Mulish",
+                  "fontWeight": 700,
+                  "fontSize": 24,
+                  "lineHeightPx": 30,
+                  "letterSpacing": -0.3,
+                  "textAlignHorizontal": "LEFT"
+                }
+              }
+            ]
+          },
+          {
+            "id": "0:5",
+            "name": "Card",
+            "type": "FRAME",
+            "absoluteBoundingBox": { "x": 16, "y": 84, "width": 358, "height": 156 },
+            "layoutMode": "VERTICAL",
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "paddingTop": 16,
+            "paddingBottom": 16,
+            "itemSpacing": 12,
+            "cornerRadius": 12,
+            "fills": [
+              { "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1, "a": 1 } }
+            ],
+            "strokes": [
+              { "type": "SOLID", "color": { "r": 0.8862745098039215, "g": 0.9098039215686274, "b": 0.9411764705882353, "a": 1 } }
+            ],
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "children": [
+              {
+                "id": "0:6",
+                "name": "Badge",
+                "type": "FRAME",
+                "absoluteBoundingBox": { "x": 33, "y": 100, "width": 96, "height": 20 },
+                "cornerRadius": 9999,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "gradientStops": [
+                      {
+                        "position": 0,
+                        "color": { "r": 0.9098039215686274, "g": 0.9529411764705882, "b": 1, "a": 1 }
+                      },
+                      {
+                        "position": 1,
+                        "color": { "r": 0.8588235294117647, "g": 0.9215686274509803, "b": 1, "a": 1 }
+                      }
+                    ]
+                  }
+                ],
+                "children": [
+                  {
+                    "id": "0:7",
+                    "name": "Badge Text",
+                    "type": "TEXT",
+                    "absoluteBoundingBox": { "x": 41, "y": 102, "width": 80, "height": 16 },
+                    "characters": "Identity",
+                    "fills": [
+                      { "type": "SOLID", "color": { "r": 0, "g": 0.3607843137254902, "b": 0.6823529411764706, "a": 1 } }
+                    ],
+                    "style": {
+                      "fontFamily": "Instrument Sans",
+                      "fontWeight": 600,
+                      "fontSize": 11,
+                      "lineHeightPx": 16,
+                      "letterSpacing": 0.4,
+                      "textAlignHorizontal": "CENTER"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "0:8",
+                "name": "Sample Vector",
+                "type": "VECTOR",
+                "absoluteBoundingBox": { "x": 33, "y": 132, "width": 20, "height": 20 },
+                "fills": [
+                  { "type": "SOLID", "color": { "r": 0.2784313725490196, "g": 0.3333333333333333, "b": 0.4117647058823529, "a": 1 } }
+                ],
+                "effects": [
+                  {
+                    "type": "DROP_SHADOW",
+                    "color": { "r": 0, "g": 0, "b": 0, "a": 0.15 },
+                    "offset": { "x": 0, "y": 2 },
+                    "radius": 4,
+                    "spread": 0,
+                    "visible": true
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

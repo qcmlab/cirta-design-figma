@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local secrets and caches used when dogfooding this framework in this repo
+.env.figma
+.figma-token
+design/figma/**/.cache/
+.cirta-figma/

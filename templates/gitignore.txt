@@ -1,0 +1,4 @@
+# Figma design framework (local token + raw API cache)
+.env.figma
+.figma-token
+design/figma/**/.cache/

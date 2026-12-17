@@ -1,0 +1,16 @@
+{
+  "stack": "generic",
+  "designSize": {
+    "width": 390,
+    "height": 884
+  },
+  "outputDir": "design/figma",
+  "unitStrategy": "px",
+  "rules": "AGENTS.md",
+  "verify": {},
+  "skills": {
+    "autoDiscover": true,
+    "paths": [],
+    "additional": []
+  }
+}
